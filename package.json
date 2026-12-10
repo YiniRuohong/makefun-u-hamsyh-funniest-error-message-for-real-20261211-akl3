@@ -1,0 +1,15 @@
+{
+  "name": "makefun-u-hamsyh-funniest-error-message-for-real-20261210-ho1j",
+  "version": "1.0.0",
+  "private": true,
+  "description": "make.fun bounty entry: the funniest single-sentence error message for an everyday human problem.",
+  "type": "module",
+  "main": "main.ts",
+  "scripts": {
+    "start": "node main.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
+}

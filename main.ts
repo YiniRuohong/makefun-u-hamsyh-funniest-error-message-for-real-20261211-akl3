@@ -2,14 +2,15 @@
  * make.fun · "Funniest Error Message for Real Life Wins"
  *
  * Writes the single-sentence entry to disk, then prints its character length.
- * Plain TypeScript, no build step — run with `node main.ts` (Node 22+).
+ * Plain TypeScript, no build step - run with `node main.ts` (Node 22+).
  */
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
+// 0x48414E44 spells "HAND" in ASCII, which is the whole joke.
 const ENTRY =
-  "ERR_SOCK_DISCONTINUITY (0x534F434B): laundry completed with an odd sock count; the dryer has retained counsel and declined to comment.";
+  "ERR_DEVICE_NOT_FOUND (0x48414E44): device could not be located while being held; ticket escalated to the other hand.";
 
 const outputPath = process.env.MAKEFUN_OUTPUT ?? "/output/entry.txt";
 

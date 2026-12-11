@@ -1,1 +1,1 @@
-ERR_SOCK_DISCONTINUITY (0x534F434B): laundry completed with an odd sock count; the dryer has retained counsel and declined to comment.
+ERR_DEVICE_NOT_FOUND (0x48414E44): device could not be located while being held; ticket escalated to the other hand.
